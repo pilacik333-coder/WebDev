@@ -8,7 +8,7 @@
 </head>
 <body>
     <header>
-        <a class="brand" href="../index.html">Discover Dobre Miasto <small>City Guide</small></a>
+        <a class="brand" href="../index.html">Dobre Miasto <small>City Guide</small></a>
         <nav aria-label="Main navigation">
             <a href="../index.html">Home</a>
             <a href="../pages/attractions.html">Attractions</a>
@@ -19,15 +19,26 @@
     </header>
 
     <main>
-        <img class="banner" src="../images/town.jpg" alt="Dobre Miasto from above, with the basilica in the centre">
+        <!-- <img class="banner" src="../images/town.jpg" alt="Dobre Miasto from above, with the basilica in the centre"> -->
         <h1>Contact Us</h1>
-        <p>If you have any questions or feedback, please don't hesitate to get in touch with us.</p>
+        <p>If you have any questions or feedback, please don't hesitate to get in touch with us using the form below.</p>
+        <form id="contactForm" onsubmit="ContactUs(); return false;">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
 
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
 
     </main>
 
     <footer>
-
+        Dobre Miasto
     </footer>
 </body>
 </html>
