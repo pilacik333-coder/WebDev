@@ -20,7 +20,7 @@ h1, h2, h3 {
   line-height: 1.15;
 }
 
-h1 { font-size: 2.5rem; margin: bottom 12px;}
+h1 { font-size: 2.5rem; margin-bottom: 12px; }
 h2 { margin-top: 32px; }
 a {color:#26352d; }
 a:hover {color: red; text-decoration: underline;}
@@ -32,7 +32,7 @@ header {
   align-items: center;
   gap: 12px;
   justify-content: space-between;
-  padding:18 px 0;
+  padding: 18px 0;
   border-bottom: 1px solid #c8cfc6;
 }
 nav {
@@ -45,3 +45,5 @@ nav a {
   padding :5px 0;
 }
 nav a[aria-current="page"] { font-weight: bold; }
+.brand { text-decoration: none; font-size: 1.5rem; font-weight: bold; }
+.brand small { color: #943e26; font-size: 1rem; }
