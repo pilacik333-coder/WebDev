@@ -18,17 +18,40 @@
         </nav>
     </header>
 
-    <main>
-        <!-- <img class="banner" src="../images/town.jpg" alt="Dobre Miasto from above, with the basilica in the centre"> -->
-    
+    <main>    
         <h1>Favourites</h1>
         <p>Explore your favourite places in Dobre Miasto.</p>
-
-
+        <p id="empty">Your list is empty. <a href="attractions.html">Browse attractions</a>.</p>
+    <ul>
+      <li class="saved-place" id="basilica" hidden>
+        <a href="attractions.html#basilica">Collegiate Basilica</a>
+        <button onclick="toggleFavourite('basilica')">Remove</button>
+      </li>
+      <li class="saved-place" id="tower" hidden>
+        <a href="attractions.html#tower">Stork Tower</a>
+        <button onclick="toggleFavourite('tower')">Remove</button>
+      </li>
+      <li class="saved-place" id="museum" hidden>
+        <a href="attractions.html#museum">Town Open-Air Museum</a>
+        <button onclick="toggleFavourite('museum')">Remove</button>
+      </li>
+      <li class="saved-place" id="river" hidden>
+        <a href="attractions.html#river">River Łyna</a>
+        <button onclick="toggleFavourite('river')">Remove</button>
+      </li>
+      <li class="saved-place" id="library" hidden>
+        <a href="attractions.html#library">Old Evangelical Church</a>
+        <button onclick="toggleFavourite('library')">Remove</button>
+      </li>
+      <li class="saved-place" id="chapel" hidden>
+        <a href="attractions.html#chapel">St George’s Chapel</a>
+        <button onclick="toggleFavourite('chapel')">Remove</button>
+      </li>
+    </ul>
     </main>
 
     <footer>
-        Dobre Miasto
+        Explore Dobre Miasto. Author: Pascal
     </footer>
 </body>
 </html>

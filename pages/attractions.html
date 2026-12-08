@@ -19,15 +19,87 @@
     </header>
 
     <main>
-        <!-- <img class="banner" src="../images/town.jpg" alt="Dobre Miasto from above, with the basilica in the centre"> -->
         <h1>Attractions in Dobre Miasto</h1>
         <p>Discover the top attractions and things to do in Dobre Miasto.</p>
+        <p>Search by name or choose a category.</p>
+        <label for="Search">Search:</label>
+        <input type="search" id="search" oninput="filterPlaces()">
+        <label for="category">Category:</label>
+        <select id="category" onchange="filterPlaces()">
+            <option>All</option>
+            <option>Landmark</option>
+            <option>Cultural</option>
+            <option>Outdoors</option>
+        </select>
+        <p id="results" role="status">Places found: 6</p>
+
+    <div class="cards">
+      <article class="card" id="basilica" data-category="Landmark" data-keywords="Bazylika kolegiacka">
+        <img src="../media/images/basilica.jpg" alt="Red-brick basilica and orange roofs reflected in the Łyna">
+        <h2>Collegiate Basilica</h2>
+        <p class="location">Landmark · Town centre</p>
+        <p>Follow the brick tower above the rooftops to the town’s Gothic collegiate church.</p>
+        <button onclick="showDetails(this, 'basilica-info')" aria-controls="basilica-info" aria-expanded="false">View details</button>
+        <button class="save" data-place="basilica" onclick="toggleFavourite('basilica')">Save</button>
+        <p id="basilica-info" hidden>Built in the 14th century, the basilica is easiest to appreciate from two sides. Walk around the brick exterior, then look back across the water for a wider view.</p>
+      </article>
+
+      <article class="card" id="tower" data-category="Landmark" data-keywords="Baszta Bociania">
+        <img src="../media/images/tower.jpg" alt="Round brick Stork Tower with a conical tiled roof">
+        <h2>Stork Tower</h2>
+        <p class="location">Landmark · Old town walls</p>
+        <p>A round watchtower survives from the walls that once enclosed the town.</p>
+        <button onclick="showDetails(this, 'tower-info')" aria-controls="tower-info" aria-expanded="false">View details</button>
+        <button class="save" data-place="tower" onclick="toggleFavourite('tower')">Save</button>
+        <p id="tower-info" hidden>The Polish name refers to storks nesting on the roof. From the foot of the tower, continue along the old houses on Sowińskiego Street.</p>
+      </article>
+
+      <article class="card" id="museum" data-category="Culture" data-keywords="Skansen Miejski">
+        <img src="../media/images/museum.jpg" alt="Historic white and pink houses along the path near Stork Tower">
+        <h2>Town Open-Air Museum</h2>
+        <p class="location">Culture · Sowińskiego Street</p>
+        <p>Step into the world of bakers, shoemakers and tailors in a row of old townhouses.</p>
+        <button onclick="showDetails(this, 'museum-info')" aria-controls="museum-info" aria-expanded="false">View details</button>
+        <button class="save" data-place="museum" onclick="toggleFavourite('museum')">Save</button>
+        <p id="museum-info" hidden>The restored houses recreate the workshops and living rooms of local craftspeople. Check visiting arrangements with the town’s cultural centre before going inside.</p>
+      </article>
+
+      <article class="card" id="river" data-category="Outdoors" data-keywords="Łyna Lyna">
+        <img src="../media/images/river.jpg" alt="Trees and brick waterfront buildings reflected in the River Łyna">
+        <h2>River Łyna</h2>
+        <p class="location">Outdoors · Town centre riverbanks</p>
+        <p>See the quieter side of Dobre Miasto from the banks of the river.</p>
+        <button onclick="showDetails(this, 'river-info')" aria-controls="river-info" aria-expanded="false">View details</button>
+        <button class="save" data-place="river" onclick="toggleFavourite('river')">Save</button>
+        <p id="river-info" hidden>Pause near a bridge in the centre to see how the water curves around the old town. Look back towards the basilica for a photograph of the skyline.</p>
+      </article>
+
+      <article class="card" id="library" data-category="Culture" data-keywords="Dawny kościół ewangelicki">
+        <img src="../media/images/library.jpg" alt="Pale square tower and arched windows of the former Evangelical church">
+        <h2>Old Evangelical Church</h2>
+        <p class="location">Culture · Górna Street</p>
+        <p>A pale tower marks this former church, now home to the town’s public library.</p>
+        <button onclick="showDetails(this, 'library-info')" aria-controls="library-info" aria-expanded="false">View details</button>
+        <button class="save" data-place="library" onclick="toggleFavourite('library')">Save</button>
+        <p id="library-info" hidden>Find the building at Górna 1A. Its light façade makes a good comparison with the older red-brick basilica. Check library hours if you plan to go inside.</p>
+      </article>
+
+      <article class="card" id="chapel" data-category="Landmark" data-keywords="Kaplica św. Jerzego">
+        <img src="../media/images/chapel.jpg" alt="Small roadside chapel built of red brick with a tiled roof">
+        <h2>St George’s Chapel</h2>
+        <p class="location">Landmark · Wojska Polskiego Street</p>
+        <p>Look for this small roadside chapel on a walk along Wojska Polskiego Street.</p>
+        <button onclick="showDetails(this, 'chapel-info')" aria-controls="chapel-info" aria-expanded="false">View details</button>
+        <button class="save" data-place="chapel" onclick="toggleFavourite('chapel')">Save</button>
+        <p id="chapel-info" hidden>This is an exterior stop. Take a moment to look at its shape and brickwork, an example of the small roadside shrines found across Warmia.</p>
+      </article>
+
 
 
     </main>
 
     <footer>
-        Dobre Miasto
+        Explore Dobre Miasto. Author: Pascal
     </footer>
 </body>
 </html>
