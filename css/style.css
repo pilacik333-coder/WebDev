@@ -12,20 +12,22 @@ body {
   object-fit: cover;
   object-position: center;
   display: block;
-  margin-top: 18px;
+  margin-top: 10px;
 }
-
-h1, h2, h3 {
-  font-family: Georgia, serif;
-  line-height: 1.15;
+.banners {
+  width: 100%;
+  aspect-ratio: 1.8;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  margin-top: 10px;
 }
-
-h1 { font-size: 2.5rem; margin-bottom: 12px; }
-h2 { margin-top: 32px; }
-a {color:#26352d; }
-a:hover {color: red; text-decoration: underline;}
-
-footer { border-top: 1px solid #c8cfc6; margin-top: 36px; padding: 18px 0; font-size:x-small; }
+.logo {
+  width:25%;
+  object-position: center;
+  display:block;
+  margin: auto;
+}
 header {
   display: flex;
   flex-wrap: wrap;
@@ -35,6 +37,21 @@ header {
   padding: 18px 0;
   border-bottom: 1px solid #c8cfc6;
 }
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  line-height: 1.15;
+}
+
+h1 { font-size: 2.5rem; margin-bottom: 12px; }
+h2 { font-size: 1.5rem; margin-top: 32px; }
+h3 { font-size: 1.25rem; margin-top: 24px; }
+a {color:#26352d; }
+a:hover {color: red; text-decoration: underline;}
+
+footer { border-top: 1px solid #c8cfc6; margin-top: 36px; padding: 18px 0; font-size:x-small; }
+.footer {width: 20%; display:flex; align-items:bottom; margin-top: 6px; margin-left: 6px;}
+
 nav {
   display: flex;
   flex-wrap: wrap;
@@ -91,4 +108,13 @@ input, select, textarea {
 }
 @media (min-width: 950px) {
   .cards { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+.map {
+  width: 100%;
+  aspect-ratio: 1.8;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  margin-top: 10px;
 }

@@ -87,3 +87,23 @@ function checkEnquiry() {
   }
   return false; // Zatrzymaj formularz na stronie.
 }
+
+
+//banners slideshow
+let banners = [
+  "media/images/town.jpg",
+  "media/images/basilica.jpg",
+  "media/images/basilica_winter.jpg",
+  "media/images/chapel.jpg",
+  "media/images/river.jpg"
+];
+let currentBanner = 0;
+
+function showNextBanner() {
+  currentBanner++;
+  if (currentBanner >= banners.length) {
+    currentBanner = 0;
+  }
+  document.getElementsByClassName("banners")[0].src = banners[currentBanner];
+}
+  setInterval(showNextBanner, 1000); // Change banner every 5 seconds
