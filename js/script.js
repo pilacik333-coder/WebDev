@@ -106,4 +106,4 @@ function showNextBanner() {
   }
   document.getElementsByClassName("banners")[0].src = banners[currentBanner];
 }
-  setInterval(showNextBanner, 1000); // Change banner every 5 seconds
+  setInterval(showNextBanner, 5000); // Change banner every 5 seconds
