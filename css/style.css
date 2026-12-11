@@ -15,7 +15,7 @@ body {
   margin-top: 10px;
 }
 .banners {
-  width: 100%;
+  width: 80%;
   aspect-ratio: 1.8;
   object-fit: cover;
   object-position: center;
