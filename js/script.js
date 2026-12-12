@@ -107,3 +107,12 @@ function showNextBanner() {
   document.getElementsByClassName("banners")[0].src = banners[currentBanner];
 }
   setInterval(showNextBanner, 5000); // Change banner every 5 seconds
+
+
+  //nearby map slideshow on mouseover
+  let nearbyMaps = [
+    "media/images/NearBy/near_by_map.jpg"];
+
+    function PicturesOnMap() {
+
+    }

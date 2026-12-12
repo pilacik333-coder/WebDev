@@ -109,30 +109,3 @@ input, select, textarea {
 @media (min-width: 950px) {
   .cards { grid-template-columns: 1fr 1fr 1fr; }
 }
-
-.nearby-map {position: relative ;}
-
-.nearby-map .map {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.map-pin {
-  position: absolute;
-  display: block;
-  width: 24px;
-  height: 24px;
-  background-color: red;
-  border-radius: 50%;
-  transform: translate(-50%, -50%);
-  cursor: pointer;
-}
-.map-pin-DobreMiasto { left: 28%; top: 40%;}
-.map-pin-Bartoszyce { left: 37.5%; top: 15.5%;}
-.map-pin-Olsztyn { left: 29%; top: 48%;}
-.map-pin-Ketrzyn { left: 53%; top: 27%; }
-.map-pin-Mragowo { left: 51%; top: 40%; }
-.map-pin-Augustow { left: 93%; top: 46%; }
-.map-pin-LidzbarkWarminski { left: 32%; top: 25%; }
-.map-pin-Mikolajki { left: 55%; top: 47%; }

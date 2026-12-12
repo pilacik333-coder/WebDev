@@ -4,8 +4,11 @@
   <meta charset="utf-8">
   <title>Home | Discover Dobre Miasto</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/map.css">
   <script src="js/script.js" defer></script>
-    <header>
+</head>
+<body>
+<header>
         <a class="brand" href="index.html">Dobre Miasto <small>City Guide</small></a>
         <img class="logo" src="media/images/dobre_miasto_logo_2.jpg" alt="Logo">
         <nav aria-label="Main navigation">
@@ -28,15 +31,71 @@
 
     <h3>Near By</h3>
     <div class="nearby-map">
-        <img class="map" src="media/images/NearBy/near_by_map.jpg" alt="Map of the area around Dobre Miasto, showing nearby towns and roads">
-        <a class="map-pin map-pin-DobreMiasto" href="pages/attractions/basilica.html" alt="Basilica of St. John the Baptist"></a>
-        <a class="map-pin map-pin-Bartoszyce" href="https://www.tripadvisor.co.uk/Tourism-g1600827-Bartoszyce_Warmia_Masuria_Province_Northern_Poland-Vacations.html" alt="Bartoszyce"></a>
-        <a class="map-pin map-pin-Olsztyn" href="https://www.tripadvisor.co.uk/Tourism-g274812-Olsztyn_Warmia_Masuria_Province_Northern_Poland-Vacations.html" alt="Olsztyn"></a>
-        <a class="map-pin map-pin-Ketrzyn" href="https://www.tripadvisor.co.uk/Tourism-g274813-Ketrzyn_Warmia_Masuria_Province_Northern_Poland-Vacations.html" alt="Kętrzyn"></a>
-        <a class="map-pin map-pin-Mragowo" href="https://www.tripadvisor.co.uk/Tourism-g274814-Mragowo_Warmia_Masuria_Province_Northern_Poland-Vacations.html" alt="Mrągowo"></a>
-        <a class="map-pin map-pin-Augustow" href="https://www.tripadvisor.co.uk/Tourism-g274815-Augustow_Warmia_Masuria_Province_Northern_Poland-Vacations.html" alt="Augustów"></a>
-        <a class="map-pin map-pin-LidzbarkWarminski" href="https://www.tripadvisor.co.uk/Tourism-g274816-Lidzbark_Warminski_Warmia_Masuria_Province_Northern_Poland-Vacations.html" alt="Lidzbark Warminski"></a>
-        <a class="map-pin map-pin-Mikolajki" href="https://www.tripadvisor.co.uk/Tourism-g274817-Mikolajki_Warmia_Masuria_Province_Northern_Poland-Vacations.html" alt="Mikołajki"></a>
+      <img class="map"
+           src="media/images/NearBy/near_by_map.jpg"
+           alt="Map of the area around Dobre Miasto, showing nearby towns and roads">
+
+      <div class="map-point map-point-DobreMiasto">
+        <a class="map-pin"
+           href="pages/attractions/basilica.html"
+           aria-label="Basilica of St. John the Baptist"></a>
+        <div class="map-popup">
+          <h4>Dobre Miasto</h4>
+          <img src="media/images/town.jpg"
+               alt="Dobre Miasto from above, with the basilica in the centre">
+          <a href="pages/attractions/basilica.html">Zobacz bazylikę</a>
+        </div>
+      </div>
+
+      <div class="map-point map-point-Bartoszyce">
+        <a class="map-pin"
+           href="https://www.tripadvisor.co.uk/Tourism-g1600827-Bartoszyce_Warmia_Masuria_Province_Northern_Poland-Vacations.html"
+           aria-label="Bartoszyce"></a>
+      </div>
+
+      <div class="map-point map-point-Olsztyn">
+        <a class="map-pin"
+           href="https://www.tripadvisor.co.uk/Tourism-g274812-Olsztyn_Warmia_Masuria_Province_Northern_Poland-Vacations.html"
+           aria-label="Olsztyn"></a>
+      </div>
+
+      <div class="map-point map-point-Ketrzyn">
+        <a class="map-pin"
+           href="https://www.tripadvisor.co.uk/Tourism-g274813-Ketrzyn_Warmia_Masuria_Province_Northern_Poland-Vacations.html"
+           aria-label="Kętrzyn"></a>
+      </div>
+
+      <div class="map-point map-point-Mragowo">
+        <a class="map-pin"
+           href="https://www.tripadvisor.co.uk/Tourism-g274814-Mragowo_Warmia_Masuria_Province_Northern_Poland-Vacations.html"
+           aria-label="Mrągowo"></a>
+      </div>
+
+      <div class="map-point map-point-Augustow">
+        <a class="map-pin"
+           href="https://www.tripadvisor.co.uk/Tourism-g274815-Augustow_Warmia_Masuria_Province_Northern_Poland-Vacations.html"
+           aria-label="Augustów"></a>
+        <div class="map-popup">
+          <h4>Augustów</h4>
+          <img src="media/images/NearBy/augustow.jpg"
+               alt="Jeziora w okolicy Augustowa">
+          <a href="https://www.tripadvisor.co.uk/Tourism-g274815-Augustow_Warmia_Masuria_Province_Northern_Poland-Vacations.html">
+            Zobacz Augustów
+          </a>
+        </div>
+      </div>
+
+      <div class="map-point map-point-LidzbarkWarminski">
+        <a class="map-pin"
+           href="https://www.tripadvisor.co.uk/Tourism-g274816-Lidzbark_Warminski_Warmia_Masuria_Province_Northern_Poland-Vacations.html"
+           aria-label="Lidzbark Warmiński"></a>
+      </div>
+
+      <div class="map-point map-point-Mikolajki">
+        <a class="map-pin"
+           href="https://www.tripadvisor.co.uk/Tourism-g274817-Mikolajki_Warmia_Masuria_Province_Northern_Poland-Vacations.html"
+           aria-label="Mikołajki"></a>
+      </div>
     </div>
         
 
